@@ -1,0 +1,7 @@
+[package]
+name = "2b3/ragdoll-system"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
